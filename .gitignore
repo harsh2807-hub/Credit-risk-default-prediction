@@ -1,0 +1,28 @@
+# --- Data (never commit: 2.5 GB of Kaggle files) ---
+data/
+data/**/*.csv
+*.csv
+
+# --- Reference solutions (mine only, not for the repo) ---
+solutions/
+
+# --- Environments ---
+.venv/
+env/
+venv/
+
+# --- Jupyter ---
+Untitled*.ipynb
+.ipynb_checkpoints/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+
+# --- OS / editor ---
+Thumbs.db
+.DS_Store
+.vscode/
+
+# --- Personal working rules (not part of the project) ---
+CLAUDE.md
